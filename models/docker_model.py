@@ -13,7 +13,7 @@ class DockerModel:
             base_url='http://localhost:12434/engines/llama.cpp/v1',
             api_key='not-needed'
         )
-        self.model = model_name
+        self.model_name = model_name
 
     def chat(self, messages: list[dict]) -> str:
         response = self.client.chat.completions.create(
